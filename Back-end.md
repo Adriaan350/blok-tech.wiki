@@ -1,6 +1,7 @@
 # Bronnen
 
 # Database connectie
+Hij haalt de database op via een hostlink en die wordt opgehaald uit het .env bestand. 
 ```js
 require('dotenv').config();
 const uri = process.env.ATLAS_URI;
@@ -21,8 +22,8 @@ const connectie = async (mongoose) => {
 
 module.exports = connectie;
 ```
-
 # Routes
+Hier staan alle routes naar alle pagina's, ook staat de 404 hier weergegeven. Als de gebruiker de specifieke / intypt dan wordt de pagina gerendered.
 ```js
 app.get('/login', (request, response) => {
   response.render('login')
@@ -60,9 +61,8 @@ app.get('*', (request, response) => {
   response.send('NOPE 404', 404);
 });
 ```
-
-
 # Model
+Hier is het schema. Daar zet ik in wat er moet gebeuren in de database. Dus email is een type string en moet uniek zijn.
 ```js
 const mongoose = require('mongoose');
 var passportLocalMongoose=require("passport-local-mongoose");
@@ -100,6 +100,7 @@ const Users = mongoose.model('Users', UserForm);
 module.exports = Users;
 ```
 # Register
+Hier geef ik door wat de gebruiker typt en het wordt vervolgens in de database opgeslagen.
 ```js
 app.post("/registered", async (request, response) => {
   try {
@@ -113,6 +114,7 @@ app.post("/registered", async (request, response) => {
 });
 ```
 # login
+Hier geef ik door wat de gebruiker typt en het wordt vervolgens in de database opgeslagen.
 ```js
 app.post('/login', passport.authenticate('local', {
   successRedirect: '/',
@@ -136,6 +138,7 @@ app.post('/change', magIk, async (request, respond) => {
 });
 ```
 # Delete
+Als de gebruiker zijn/haar gebruikersnaam intoetst dan wordt diegenes account verwijderd.
 ```js
 app.post("/delete", async (request, response) => {
   try {
