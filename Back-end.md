@@ -23,12 +23,89 @@ module.exports = connectie;
 ```
 
 # Model
+```js
+const mongoose = require('mongoose');
+var passportLocalMongoose=require("passport-local-mongoose");
+require('../connect.js')
 
-# Add
+const UserForm = new mongoose.Schema({
+    email: {
+        type: String,
+        require: true,
+        unique: true
+    },
+    username: {
+        type: String,
+        require: true,
+        unique: true
+    },
+    password: {
+        type: String,
+        require: true
+    },
+    name: {
+        type: String,
+        require: true,
+    },
+    age: {
+        type: Number,
+        require: true,
+    }
+});
 
-# Find
+UserForm.plugin(passportLocalMongoose);
 
+const Users = mongoose.model('Users', UserForm);
+
+module.exports = Users;
+```
+# Register
+```js
+app.post("/registered", async (request, response) => {
+  try {
+    request.body.password = bcrypt.hashSync(request.body.password, 10);
+    const user = new User(request.body);
+    const result = await user.save();
+    response.redirect('login');
+  } catch (error) {
+    response.status(500).send(error);
+  }
+});
+```
+# login
+```js
+app.post('/login', passport.authenticate('local', {
+  successRedirect: '/',
+  failureRedirect: '/login',
+  failureFlash: true
+}));
+```
 # Update
-
+```js
+app.post('/change', magIk, async (request, respond) => {
+  try {
+    request.body.password = bcrypt.hashSync(request.body.password, 10);
+    const filter = { username: request.user.username };
+    const user = await User.findOne({ username: request.user.username });
+    await User.updateOne(filter, { password: request.body.password });
+    await user.save()
+      .then(() => { respond.redirect('/'); });
+  } catch {
+    respond.status(500).send();
+  }
+});
+```
 # Delete
-
+```js
+app.post("/delete", async (request, response) => {
+  try {
+    const user = await User.findOneAndDelete({ username: request.body.username }).exec();
+    if (!user) {
+      return response.status(400).send({ message: "De gebruikersnaam bestaat niet" });
+    }
+    response.redirect('register')
+  } catch (error) {
+    response.status(500).send(error);
+  }
+});
+```
