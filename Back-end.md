@@ -1,5 +1,6 @@
 # Bronnen
 https://mongoosejs.com/docs/documents.html
+
 https://www.youtube.com/channel/UCFbNIlppjAuEX4znoulh0Cw
 # Database connectie
 Hij haalt de database op via een hostlink en die wordt opgehaald uit het .env bestand. 
