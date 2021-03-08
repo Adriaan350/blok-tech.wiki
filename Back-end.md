@@ -22,6 +22,44 @@ const connectie = async (mongoose) => {
 module.exports = connectie;
 ```
 
+# Delete
+```js
+app.get('/login', (request, response) => {
+  response.render('login')
+});
+
+app.get('/register', (request, response) => {
+  response.render('register')
+});
+
+app.get('/instellingen', magIk, (request, response) => {
+  response.render('instellingen')
+});
+
+app.get('/voetbal', magIk, (request, response) => {
+  response.render('voetbal')
+});
+
+app.get('/delete', (request, response) => {
+  response.render('delete')
+});
+
+app.get('/', magIk, (request, response) => {
+  response.render('index', {
+    name: request.user.name
+  });
+});
+
+app.get('/logout', (request, response) => {
+  request.logout();
+  request.flash('uitgelogd');
+  response.redirect('login');
+});
+
+app.get('*', (request, response) => {
+  response.send('NOPE 404', 404);
+});
+```
 # Model
 ```js
 const mongoose = require('mongoose');
