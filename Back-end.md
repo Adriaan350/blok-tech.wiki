@@ -22,7 +22,7 @@ const connectie = async (mongoose) => {
 module.exports = connectie;
 ```
 
-# Delete
+# Routes
 ```js
 app.get('/login', (request, response) => {
   response.render('login')
@@ -60,6 +60,8 @@ app.get('*', (request, response) => {
   response.send('NOPE 404', 404);
 });
 ```
+
+
 # Model
 ```js
 const mongoose = require('mongoose');
