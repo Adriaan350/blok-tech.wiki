@@ -123,14 +123,13 @@ Een closure is de combinatie van een functie in functie met referenties naar de 
 Hier wordt een console.log in een functie gedaan en die functie roept een variabele in de buitenste functie aangeroepen. Dit is een voorbeeld van closure.
 ```js
 function outerFunc() {
-  let outerVar = 'I am outside!';
+  let outerVar = 'Dit is erbuiten';
 
   function innerFunc() {
-    console.log(outerVar); // logs: "I am outside!"
+    console.log(outerVar); // logs: "Dit is erbuiten"
   }
 
   innerFunc();
 }
-
 outerFunc();
 ```
