@@ -1,6 +1,3 @@
-
-## Headers
-
 # Job story
 
 # Front-end Week 1:
