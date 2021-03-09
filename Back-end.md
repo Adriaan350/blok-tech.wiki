@@ -1,7 +1,3 @@
-# Bronnen
-https://mongoosejs.com/docs/documents.html
-
-https://www.youtube.com/channel/UCFbNIlppjAuEX4znoulh0Cw
 # Database connectie
 Hij haalt de database op via een hostlink en die wordt opgehaald uit het .env bestand. 
 ```js
@@ -154,3 +150,13 @@ app.post("/delete", async (request, response) => {
   }
 });
 ```
+# Bronnen
+https://mongoosejs.com/docs/documents.html
+
+https://nodejs.org/en/docs/
+
+https://www.npmjs.com/package/bcrypt
+
+https://stackoverflow.com/
+
+https://www.youtube.com/channel/UCFbNIlppjAuEX4znoulh0Cw
