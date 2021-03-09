@@ -35,7 +35,7 @@ Voor de meest gebruikte attributen kan het worden benaderd door een property met
 ## Chapter 5 Higher-Order Functions
 
 ## Begrip
-1. 
+1. Scope
 
 # Front-end Week 4:
 ## Begrip
