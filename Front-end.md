@@ -37,6 +37,42 @@ Voor de meest gebruikte attributen kan het worden benaderd door een property met
 
 
 ## Scope
+Als het gaat om Scope zijn er meerdere varianten. De 2 grootste zijn Local scope en Global scope. 
+Local scope
+Bij een variabele bijvoorbeeld, als een variabele in een function staat dan kan de variabele alleen worden opgehaald in die functie dat heet Local scope. Zoals hier te zien: user staat in de functie en wordt dus ook opgehaald binnen de functie, maar het is niet mogelijk de variabele op te halen buiten deze functie.
+```js
+// Database Model
+const User = require('./models/Users.js');
+
+app.post("/registered", async (request, response) => {
+  try {
+    request.body.password = bcrypt.hashSync(request.body.password, 10);
+    const user = new User(request.body);
+    const result = await user.save();
+    response.redirect('login');
+  } catch (error) {
+    response.status(500).send(error);
+  }
+});
+```
+Global scope
+Als een variabele buiten een functie staat dan kan hij overal opgehaald worden. Zoals hier bij ‘User’ 
+// Database Model
+const User = require('./models/Users.js');
+
+app.post("/registered", async (request, response) => {
+  try {
+    request.body.password = bcrypt.hashSync(request.body.password, 10);
+    const user = new User(request.body);
+    const result = await user.save();
+    response.redirect('login');
+  } catch (error) {
+    response.status(500).send(error);
+  }
+});
+
+Lexical scope
+Als er meerdere functies in elkaar zitten dan hebben de binnenste functies de mogelijkheid om de variabelen van de buitenste functies op te halen. Dat heet Lexical scope.
 
 # Front-end Week 4:
 ## Hoisting
