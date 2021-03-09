@@ -35,14 +35,12 @@ Voor de meest gebruikte attributen kan het worden benaderd door een property met
 # Front-end Week 3:
 ## Chapter 5 Higher-Order Functions
 
-## Begrip
-### Scope
+
+## Scope
 
 # Front-end Week 4:
-## Begrip
-### Hoisting
+## Hoisting
 
 # Front-end Week 5:
-## Begrippen
-### Context
-### Closures
+## Context
+## Closures
