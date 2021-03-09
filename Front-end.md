@@ -27,12 +27,21 @@ Als je een webpagina opent dan haalt de browser de HTML op en dan wordt dat gepa
 Voor de meest gebruikte attributen kan het worden benaderd door een property met dezelfde naam als een element van een DOM object. 
 
 # Front-end Week 2:
+## Chapter 15: Handling Events
+
+## Chapter 18: HTTP and Forms
 
 # Front-end Week 3:
+## Chapter 5 Higher-Order Functions
+
+## Begrip
+1. 
 
 # Front-end Week 4:
+## Begrip
 1. Hoisting
 
 # Front-end Week 5:
+## Begrippen
 1. Context
 2. Closures
