@@ -98,7 +98,7 @@ const Users = mongoose.model('Users', UserForm);
 module.exports = Users;
 ```
 # Register
-Hier geef ik door wat de gebruiker typt en het wordt vervolgens in de database opgeslagen.
+De gebruiker heeft alle velden ingevult en drukt op "lets go". Zodra dat gebeurt is wordt de onderstaande code geactiveerd als het ware. Ten eerste wordt het wachtwoord gehashed met bcrypt. Vervolgens pakt hij alle tables uit de variabele user en gaan hij alle velden langs voor wat er ingevult is door de gebruiker. Dan worden alle gegevens in de database opgeslagen. Als dat lukt wordt de gebruiker doorgestuurd naar login om vervolgens te kunnen inloggen. Als dat niet lukt dan wordt de error gecatcht en dan krijgt de gebruiker een error in zijn/haar scherm.
 ```js
 app.post("/registered", async (request, response) => {
   try {
@@ -112,6 +112,7 @@ app.post("/registered", async (request, response) => {
 });
 ```
 # Update
+In het form vult de gebruiker zijn/ haar nieuwe wachtwoord in en drukt op enter. Vervolgens komt de onderstaande code in actie, als eerste hashed hij het nieuwe wachtwoord met bcrypt. Vervolgens vind hij de gebruikersnaam van de gebruiker met user findone. Als de gebruikersnaam gevonden is uit de sessie dan wordt het wachtwoord aangepast. Als dat niet lukt wordt de gebruiker niet doorgestuurd maar krijgt hij/zij een error die dan is gevangen door catch.
 ```js
 app.post('/change', magIk, async (request, respond) => {
   try {
@@ -127,7 +128,7 @@ app.post('/change', magIk, async (request, respond) => {
 });
 ```
 # Delete
-Als de gebruiker zijn/haar gebruikersnaam intoetst dan wordt diegenes account verwijderd.
+Als de gebruiker zijn/haar gebruikersnaam intoetst dan wordt diegenes account verwijderd. Dus in het form vult de gebruiker zijn/ haar gebruikersnaam in en drukt op enter. Vervolgens komt de onderstaande code in actie hij vind de gebruikersnaam en verwijderd de hele gebruiker met alle gegevens met FindOneAndDelete. Als dat niet lukt wordt de gebruiker niet doorgestuurd maar krijgt hij/zij een error die dan is gevangen door catch.
 ```js
 app.post("/delete", async (request, response) => {
   try {
