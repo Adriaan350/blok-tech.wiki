@@ -1,6 +1,7 @@
 # Job story
 
 # Front-end Week 1:
+## Progressive diclosure
 
 ## Data Structures: Objects and Arrays
 
