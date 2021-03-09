@@ -56,7 +56,8 @@ app.post("/registered", async (request, response) => {
 });
 ```
 Global scope
-Als een variabele buiten een functie staat dan kan hij overal opgehaald worden. Zoals hier bij ‘User’ 
+Als een variabele buiten een functie staat dan kan hij overal opgehaald worden. Zoals hier bij ‘User’. User staat buiten de functie en wordt binnen de functie opgehaald
+```js
 // Database Model
 const User = require('./models/Users.js');
 
@@ -70,6 +71,7 @@ app.post("/registered", async (request, response) => {
     response.status(500).send(error);
   }
 });
+```
 
 Lexical scope
 Als er meerdere functies in elkaar zitten dan hebben de binnenste functies de mogelijkheid om de variabelen van de buitenste functies op te halen. Dat heet Lexical scope.
