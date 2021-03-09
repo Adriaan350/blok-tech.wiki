@@ -78,7 +78,59 @@ Als er meerdere functies in elkaar zitten dan hebben de binnenste functies de mo
 
 # Front-end Week 4:
 ## Hoisting
+Functies en variabelen zijn beide hoisted. Hoisting is dat declaraties naar het begin van één van de scopes verplaatst worden. Dus in een globale of een Local scope. Dat betekend dus dat een functie of variabele gebruikt kan worden voordat ze gedeclareerd zijn. 
+Let en Const worden beide naar het begin geplaatst maar ze worden niet gestart. Dus dat betekend dat als je een Let gebruikt en het wordt daarvoor al gebruikt dat je een referenceError gaat krijgen. Hetzelfde geldt voor Const. 
+```js
+var initializePassport = require('./passport-config')
+initializePassport(
+  passport,
+  username => users.find(user => user.username === username),
+  id => users.find(user => user.id === id)
+);
+var passport = require('passport');
+// Code is aangepast voor voorbeeld
+```
+Dit hierboven zal dus werken, omdat het niet uit maakt wanneer de variabele wordt aangeroepen.
+```js
+const initializePassport = require('./passport-config')
+initializePassport(
+  passport,
+  username => users.find(user => user.username === username),
+  id => users.find(user => user.id === id)
+);
+const passport = require('passport');
+// Code is aangepast voor voorbeeld
+```
+Dit hierboven zal dus niet werken, omdat een const eerst gedeclareerd moet worden.
 
 # Front-end Week 5:
 ## Context
+### This
+‘this’ in Javascript werkt anders dan in andere talen. Meestal is de waarde van ‘this’ bepaald door hoe een functie wordt aangeroepen, en het kan ook anders zijn elke keer dat een functie wordt aangeroepen. Sinds ES5 kan je bind() gebruiken om de waarde van ‘this’ vast te zetten.
+### Strict mode
+In strict mode moet ‘this’ gedefinieerd worden anders blijft het niet gedefinieerd.
+### Functie
+In een functie is de waarde van ‘this’ bepalend om hoe de functie wordt aangeroepen. Dus ‘this’ hierbeneden zal standaard nu naar de eerste global context gaan en dat is window.
+```js
+function f1() {
+  return this;
+}
+// In een browser:
+f1() === window; // true
+```
 ## Closures
+Een closure is de combinatie van een functie in functie met referenties naar de buitenste functies.
+Hier wordt een console.log in een functie gedaan en die functie roept een variabele in de buitenste functie aangeroepen. Dit is een voorbeeld van closure.
+```js
+function outerFunc() {
+  let outerVar = 'I am outside!';
+
+  function innerFunc() {
+    console.log(outerVar); // logs: "I am outside!"
+  }
+
+  innerFunc();
+}
+
+outerFunc();
+```
