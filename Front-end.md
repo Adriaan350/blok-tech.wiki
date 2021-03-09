@@ -1,10 +1,14 @@
 # Job story
 
 # Front-end Week 1:
-## Progressive diclosure
+## Progressive enhancement
+Progressive enhancement zorgt voor een basislijn van essentiele content en functionaliteit voor zoveel mogelijk gebruikers. Terwijl het ook de beste levering en ervaring moet geven aan de gebruikers op de nieuwste browsers en de gebruikers die alle code kunnen uitvoeren. 
 
-## Data Structures: Objects and Arrays
+Het is handig, want het zorgt ervoor dat web developers kunnen focussen op de best mogelijke website maken terwijl het ook werkt op bijna alle browsers.
 
+
+## Artikel
+### Data Structures: Objects and Arrays
 Een Array wordt gebruikt om een reeks van data op te slaan om vervolgens te kunnen gebruiken. Een Array open en sluit je met de [] haakjes. Elke waarde wordt gescheiden door een komma. Een Array begint met tellen vanaf de 0.
 ```js
 let listOfNumbers = [2, 3, 5, 7, 11];
@@ -17,13 +21,13 @@ console.log(listOfNumbers[2 - 1]);
 ```
 Bijna alle Javascript waardes hebben een property. Alleen null en undefined hebben geen property. Als je een objecten vergelijkt met == dan zal het vergelijken met identiteit. Dus het zal alleen true zijn als het exact dezelfde waarde heeft. === vergelijkt maar kijkt ook naar de datatypes. De waardes van een string, nummer en Boolean zijn niet objecten. Het maakt Javascript niet uit als je er nieuwe waardes op zet maar die waardes worden dan niet opgeslagen. Die waardes zijn “immutable” en die kunnen niet veranderd worden.
  
-## JavaScript and the Browser
+### JavaScript and the Browser
 Computernetwerken zijn er al sinds de jaren 50. Hypertext Transfer Protocol (HTTP) is een protocol om resources op te halen. Dat zijn stukken informatie zoals webpagina’s of plaatjes. Transmission Control Protocol (TCP) is een protocol die ervoor zorgt dat alles op de goede volgorde terecht komt. De Word Wide Web (WWW) is een set met protocollen. Om deel van het web te worden moet je een computer verbinden met internet en het laten luisteren naar poort 80 zodat andere computers documenten ervan kunnen ontvangen. 
 HTML staat voor Hypertext Markup Language, deze taal wordt gebruikt voor webpagina’s. Een HTML bestand bestaat uit tags die structuur geven in de tekst, zoals linkjes paragrafen en titels. HTML documenten hebben een head en een body. De head bestaat uit informatie over het document. In de body staat de website zelf. Om HTML aan javascript te linken wordt de <script> tag gebruikt.
 Programma’s die van het internet zijn gedownload kunnen gevaarlijk zijn. Je kan niet weten of de mensen erachter kwade bedoelingen hebben. Maar dat kan het web ook aantrekkelijk maken omdat het je niet heel snel in de weg zit.  Een programma isoleren heet Sandboxing. Zo kan het programma veilig gecheckt worden of het veilig is.
 In de vroege staat van het web was Mosaic de grootste browser. Na een paar jaar ging al snel iedereen over naar Netscape vervolgens was die al weer overtroffen door Internet Explorer. Een paar jaar later waren er allemaal verschillende browsers op de markt, namelijk: Firefox (non profit afstammeling van Netscape), Google Chrome en Safari. Een paar jaar geleden heeft Microsoft internet explorer vervangen voor Microsoft Edge. De nieuwste versie van Edge is gebouwd op chromium (daar zijn tegenwoordig bijna alle browsers op gebasseerd).
  
-## The Document Object Model
+### The Document Object Model
 Als je een webpagina opent dan haalt de browser de HTML op en dan wordt dat geparsed. HTML bestaat uit een aantal nested boxes. Voor elke box is een object. Zo kunnen we zien welke HTML tag erbij hoort en welke tekst erbij hoort. Dit heet Document Object Model oftewel DOM. Met javascript is het mogelijk de structuur van DOM aan te passen. Elk DOM element heeft een NodeType property, en dat bestaat uit een nummer om zo het type van Node te zien. Elementen krijgen code 1, wat ook wordt als Node.ELEMENT_NODE. Tekst Nodes krijgen code 3 (Node.TEXT_NODE). Opmerkingen krijgen een code 8 (Node.COMMENT_NODE). DOM was niet alleen gemaakt voor Javascript. Het is een neutrale taal. Het kan ook gebruikt worden voor andere systemen zoals XML, en dan is data met een HTML-like syntex. Bijna alles van de DOM structuur kan aangepast worden. Delen van het document kunnen verwijderd worden en toegevoegd worden.
 Voor de meest gebruikte attributen kan het worden benaderd door een property met dezelfde naam als een element van een DOM object. 
 
@@ -241,3 +245,10 @@ function outerFunc() {
 }
 outerFunc();
 ```
+# Bronnen
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
