@@ -29,12 +29,120 @@ Voor de meest gebruikte attributen kan het worden benaderd door een property met
 
 # Front-end Week 2:
 ## Chapter 15: Handling Events
+### Event handlers
+Event handlers zijn events (dus gebeurtenissen) die zich in de browser voordoen en met code kunnen deze events worden aangeroepen. Het bekendste event is ‘click’ dat is wanneer de gebruiker klikt op een button bijvoorbeeld. Dat kan dan worden uitgelezen door middel van code: 
+<p>Click this document to activate the handler.</p>
+```js
+  window.addEventListener("click", () => {
+    console.log("You knocked?");
+  });
+```
+
+### Event objects
+Een event object heeft meer informatie over het bepaalde opject. Dus als je een button neemt dan kan er gekeken worden naar de property van de button. Zo kan er dus bijvoorbeeld gekeken worden naar welke muisknop wordt ingedrukt:
+
+<button>Click me any way you want</button>
+```js
+  let button = document.querySelector("button");
+  button.addEventListener("mousedown", event => {
+    if (event.button == 0) {
+      console.log("Left button");
+    } else if (event.button == 1) {
+      console.log("Middle button");
+    } else if (event.button == 2) {
+      console.log("Right button");
+    }
+  });
+```
+
+### Key events
+Als een toets op het toetsenbord wordt ingedrukt dan kan dat ook opgehaald worden met de event: ‘keydown’
+```js
+  window.addEventListener("keydown", event => {
+    if (event.key == "v") {
+      document.body.style.background = "violet";
+    }
+  });
+  window.addEventListener("keyup", event => {
+    if (event.key == "v") {
+      document.body.style.background = "";
+    }
+  });
+```
+Alle event handlers zijn te vinden op deze site: https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Event_handlers 
 
 ## Chapter 18: HTTP and Forms
+### The protocol
+Een aantal populaire protocollen zijn:
+GET = om te krijgen wat je nodig hebt van de bron
+DELETE = Om een onderdeel te verwijderen
+PUT = om iets te creëren of te vervangen
+POST = om informatie te sturen
+
+### Browsers and HTTP
+Een moderne website heeft tussen de 10 en 200 middelen. Om die snel te kunnen ophalen wordt er gebruik gemaakt van GET.  Webpagina’s die formulieren hebben kunnen gegevens naar de database sturen met GET en POST. Hieronder een stukje voorbeeld code:
+```html
+<form method="POST" action="/registered">
+        <label for="email">Wat is je e-mail?</label>
+        <input type="text" name="email" required="required">
+        <label for="username">Wat wil je als gebruikersnaam?</label>
+        <input type="text" name="username" required="required">
+        <label for="password">Wat wil je als wachtwoord?</label>
+        <input type="password" name="password" required="required">
+        <label for="name">Wat is je echte naam?</label>
+        <input type="text" name="name" required="required">
+        <label for="age">Hoe oud ben je?</label>
+        <input type="text" name="age" required="required">
+        <button type="submit">Let's go</button>
+    </form>
+```
+### Fetch
+Hoe browser javascript een HTTP aanvraag doet is met fetch. Het is nog redelijk nieuw. Het eerste argument die bij fetch meegegeven moet worden is de URL.
+De text methode kan gebruikt worden om de content van het antwoord te kunnen uitlezen.
+Er zijn meerdere velden mogelijk om te gebruiken in een formulier namelijk: text, password, checkbox, radio, file. Dat zijn de bekendste <input> types.
 
 # Front-end Week 3:
 ## Chapter 5 Higher-Order Functions
+Er zijn 2 manieren om een design te maken, het kan klein en makkelijk blijven of extreem uitgebreid en lastig.
+### Higher-order functions
+Functies die werken op andere functies, door ze te zien als argumenten of door ze te ‘returnen’, deze heten ‘higher-order functions’. ‘Higher-order functions’ geven ons de mogelijkheid quote ‘abstract over actions, not just values.’ Ze komen op verschillende manieren bijvoorbeeld je kan een functie hebben die nieuwe functies kan maken. Denk daar maar even over na.
+```js
+function greaterThan(n) {
+  return m => m > n;
+}
+let greaterThan10 = greaterThan(10);
+console.log(greaterThan10(11));
+// → true
+Ook kunnen we functies hebben die andere functies aanpast
+function noisy(f) {
+  return (...args) => {
+    console.log("calling with", args);
+    let result = f(...args);
+    console.log("called with", args, ", returned", result);
+    return result;
+  };
+}
+noisy(Math.min)(3, 2, 1);
+// → calling with [3, 2, 1]
+// → called with [3, 2, 1] , returned 1
+```
 
+### Filter arrays
+Deze functie filtert arrays die een bepaalde test niet halen:
+```js
+function filter(array, test) {
+  let passed = [];
+  for (let element of array) {
+    if (test(element)) {
+      passed.push(element);
+    }
+  }
+  return passed;
+}
+
+console.log(filter(SCRIPTS, script => script.living));
+// → [{name: "Adlam", …}, …]
+```
 
 ## Scope
 Als het gaat om Scope zijn er meerdere varianten. De 2 grootste zijn Local scope en Global scope. 
