@@ -1,5 +1,5 @@
 # Database connectie
-Hij haalt de database op via een hostlink en die wordt opgehaald uit het .env bestand. 
+Hij haalt de database op via een hostlink en die wordt opgehaald uit het .env bestand. Dat wordt gedaan omdat in het .env bestand gevoelige gegevens zitten. Door .gitignore wordt .env ook niet mee gestuurd naar de github bij het pushen.
 ```js
 require('dotenv').config();
 const uri = process.env.ATLAS_URI;
