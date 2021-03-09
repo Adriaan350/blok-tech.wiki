@@ -111,15 +111,6 @@ app.post("/registered", async (request, response) => {
   }
 });
 ```
-# login
-Hier geef ik door wat de gebruiker typt en het wordt vervolgens in de database opgeslagen.
-```js
-app.post('/login', passport.authenticate('local', {
-  successRedirect: '/',
-  failureRedirect: '/login',
-  failureFlash: true
-}));
-```
 # Update
 ```js
 app.post('/change', magIk, async (request, respond) => {
