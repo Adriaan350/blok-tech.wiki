@@ -1,4 +1,6 @@
-# Front-end Week 1: context findings
+# Job story
+
+# Front-end Week 1:
 
 ## Data Structures: Objects and Arrays
 
@@ -24,3 +26,13 @@ In de vroege staat van het web was Mosaic de grootste browser. Na een paar jaar 
 Als je een webpagina opent dan haalt de browser de HTML op en dan wordt dat geparsed. HTML bestaat uit een aantal nested boxes. Voor elke box is een object. Zo kunnen we zien welke HTML tag erbij hoort en welke tekst erbij hoort. Dit heet Document Object Model oftewel DOM. Met javascript is het mogelijk de structuur van DOM aan te passen. Elk DOM element heeft een NodeType property, en dat bestaat uit een nummer om zo het type van Node te zien. Elementen krijgen code 1, wat ook wordt als Node.ELEMENT_NODE. Tekst Nodes krijgen code 3 (Node.TEXT_NODE). Opmerkingen krijgen een code 8 (Node.COMMENT_NODE). DOM was niet alleen gemaakt voor Javascript. Het is een neutrale taal. Het kan ook gebruikt worden voor andere systemen zoals XML, en dan is data met een HTML-like syntex. Bijna alles van de DOM structuur kan aangepast worden. Delen van het document kunnen verwijderd worden en toegevoegd worden.
 Voor de meest gebruikte attributen kan het worden benaderd door een property met dezelfde naam als een element van een DOM object. 
 
+# Front-end Week 2:
+
+# Front-end Week 3:
+
+# Front-end Week 4:
+1. Hoisting
+
+# Front-end Week 5:
+1. Context
+2. Closures
