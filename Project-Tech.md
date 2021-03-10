@@ -23,7 +23,9 @@
 ## Job story
 Wanneer ik de app open wil ik kunnen inloggen zodat ik de app kan gebruiken opgeslagen accountgegevens.
 ## Wireframe
-
+![scherm1](https://github.com/Adriaan350/blok-tech/blob/main/extra/scherm1.png)
+![scherm2](https://github.com/Adriaan350/blok-tech/blob/main/extra/scherm2.png)
+![scherm3](https://github.com/Adriaan350/blok-tech/blob/main/extra/scherm3.png)
 ## Requirement list:
 - De webapp moet een registreer systeem hebben
 - De webapp moet mensen kunnen laten inloggen en uitloggen
