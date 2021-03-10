@@ -19,6 +19,7 @@
   - [Linting](#linting)
 - [Week 4](#week-4)
   - [Deploy](#deploy)
+- [Bronnen](#bronnen)
 # Week 1  
 ## Job story
 Wanneer ik de app open wil ik kunnen inloggen zodat ik de app kan gebruiken opgeslagen accountgegevens.
