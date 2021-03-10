@@ -71,3 +71,20 @@ Ik gebruik eigenlijk alleen de standaard formatter in VSC. Die werkt goed en doe
 # Week 4
 ## Deploy
 Eerst ben ik gaan werken met DigitalOcean en daar lukt het maar niet, ik bleef maar een error krijgen. Toen ben ik een paar uur later naar Heroku gegaan en toen zag ik een hele handige uitleg video en moest ik dus de port goed toepassen in mijn code. Toen ik dat deed werkte mijn applicatie meteen met Heroku. Maar tot mijn verbasing werkte daarna mijn applicatie ook met DigitalOcean en toen ben ik weer terug gegaan om één hele simpele reden; geld. Ik heb geld betaald om mijn account aan te maken bij DigitalOcean dus ik wilde ook wel mijn geld eruit halen.
+
+# Bronnen
+Documenting your projects on GitHub · GitHub Guides. (z.d.). Github. https://guides.github.com/features/wikis/#creating-your-wiki
+
+Microsoft. (2016a, april 14). Visual Studio Code Themes. https://code.visualstudio.com/docs/getstarted/themes
+
+Microsoft. (2016b, april 14). Visual Studio Code User and Workspace Settings. https://code.visualstudio.com/docs/getstarted/settings
+
+TrustRadius CAPTCHA. (z.d.). TrustRadius. https://www.trustradius.com/products/brackets/reviews
+
+Visual Studio Marketplace. (z.d.). Microsoft. https://marketplace.visualstudio.com/
+
+Wes Bos. (2015, 9 april). Command Line Basics – Command Line Power User (2/11). YouTube. https://www.youtube.com/watch?v=DP218aBHm1Q
+
+Wes Bos. (2016, 4 maart). Mastering Markdown — Series Trailer. YouTube. https://youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3
+
+Wes Bos. (2019, 12 maart). ESLint + Prettier + VS Code — The Perfect Setup. YouTube. https://www.youtube.com/watch?v=lHAeK8t94as
