@@ -4,6 +4,11 @@
   - [Requirement list:](#requirement-list)
   - [Concept](#concept)
   - [Terminal](#terminal)
+- [Back-end Research](#back-end-research)
+  - [Mongoose](#mongoose)
+  - [Passport](#passport)
+  - [Bcrypt](#bcrypt)
+  - [Handlebars](#handlebars)
 - [Week 2](#week-2)
   - [Markdown](#markdown)
   - [Git](#git)
@@ -40,12 +45,51 @@ Research
 Open source is dat de code te zien is voor iedereen. Een goed voorbeeld is het operating system; Linux. Dit operating systeem is open source en daarom zijn er heel veel verschillende versies (distros). Deze zijn allemaal gebaseerd op de open source Linux code.
 ## Terminal
 Het was wat lastiger de terminal werkend te krijgen. Maar als het werkt dan werkt het ook soepel. Als de Ubuntu terminal goed geïnstalleerd is werkt het ook meteen in Visual studio code.
+# Back-end Research
+## Mongoose
+Omdat we gebruik gingen maken van MongoDB en niet MySQL, ging ik zoeken naar manieren om te verbinden met de database. De 'gewone' oplossing  was geweest om het alleen met express te doen. Maar toen kwam ik een tutorial tegen die mongoose gebruikte en dat leek stukken overzichtiger. Bij Mongoose maak je gebruik van schema's en daarin kan je heet overzichtelijk zien wat wordt opgehaald en geplaatst in de database. Bij mij is dat dus:
+```js
+const UserForm = new mongoose.Schema({
+    email: {
+        type: String,
+        require: true,
+        unique: true
+    },
+    username: {
+        type: String,
+        require: true,
+        unique: true
+    },
+    password: {
+        type: String,
+        require: true
+    },
+    name: {
+        type: String,
+        require: true,
+    },
+    age: {
+        type: Number,
+        require: true,
+    }
+});
+ ```
+Hier is duidelijk te zien wat voor verschillende data in de database wordt geplaatst en wordt opgehaald. 
+## Passport
+Ik heb voor passport gekozen, omdat er in veel uitlegvideo's over mongoose login en nodejs login passport gebruikt wordt. 
+
+## Bcrypt
+Om het veilig te houden moest ik de wachtwoorden kunnen laten hashen. Ik ging opzoeken wat een goede manier was, en de eerste 10 google results waren over Bcrypt. Dus ik begon tutorials te volgen over hoe ik Bcrypt kan toepassen.
+
+## Handlebars
+De meeste mensen hebben EJS gekozen en ik zou daar in eerste instantie ook voor gaan. Maar ik dacht ik moet op z'n minst research doen in andere mogelijkheden en toen kwam ik op Handlebars. Handlebars leek in mijn opzicht veel fijner om te gebruiken omdat de manier hoe je andere onderdelen kan importeren in html bestanden leek heel fijn.
+
 # Week 2
 ## Markdown
 Markdown is erg simpel en snel te begrijpen. Hoe meer hashtags voor een woord of zin hoe kleiner de heading. Er kunnen mooie code blokken in worden weergegeven door middel van deze dingen; ```js //hier de code ```
 ## Git
 Ik heb een git cheetsheet gemaakt om te weten hoe ik kan comitten, pushen, pullen etc. 
- 
+
 # Week 3
 ## Tekst editors
 Mijn allereerste gedachte toen ik een tekst editor moest kiezen was Visual Studio Code. Puur omdat ik daar de beste ervaringen mee heb. Toch ben ik gaan kijken naar alternatieven die ik nog niet kende. En alternatieven die ik eerder gebruikt heb maar misschien updates hebben ontvangen die mij terug kunnen halen. De tekst editors die ik eerder gebruikt heb zijn Sublime text en Atom.
@@ -68,7 +112,7 @@ Deze heb ik vorig jaar geïnstalleerd om samen te werken met anderen. Dit zal wa
 Deze is erg handig om in 1 keer een inhoudsopgave te maken.
 ## Linting
 Ik gebruik eigenlijk alleen de standaard formatter in VSC. Die werkt goed en doet wat ik wil.
- 
+
 # Week 4
 ## Deploy
 Eerst ben ik gaan werken met DigitalOcean en daar lukt het maar niet, ik bleef maar een error krijgen. Toen ben ik een paar uur later naar Heroku gegaan en toen zag ik een hele handige uitleg video en moest ik dus de port goed toepassen in mijn code. Toen ik dat deed werkte mijn applicatie meteen met Heroku. Maar tot mijn verbasing werkte daarna mijn applicatie ook met DigitalOcean en toen ben ik weer terug gegaan om één hele simpele reden; geld. Ik heb geld betaald om mijn account aan te maken bij DigitalOcean dus ik wilde ook wel mijn geld eruit halen.
