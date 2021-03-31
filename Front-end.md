@@ -36,6 +36,8 @@ Progressive enhancement zorgt voor een basislijn van essentiele content en funct
 
 Het is handig, want het zorgt ervoor dat web developers kunnen focussen op de best mogelijke website maken terwijl het ook werkt op bijna alle browsers.
 
+[De live app](https://teammates-7aej6.ondigitalocean.app/login)
+[De code](https://github.com/Adriaan350/blok-tech)
 
 ![PEbegrip](https://github.com/Adriaan350/blok-tech/blob/main/extra/Enhancement.png)
 ## Artikel
