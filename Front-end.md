@@ -253,6 +253,18 @@ Dit hierboven zal dus niet werken, omdat een const eerst gedeclareerd moet worde
 ## Context
 ### This
 ‘this’ in Javascript werkt anders dan in andere talen. Meestal is de waarde van ‘this’ bepaald door hoe een functie wordt aangeroepen, en het kan ook anders zijn elke keer dat een functie wordt aangeroepen. Sinds ES5 kan je bind() gebruiken om de waarde van ‘this’ vast te zetten.
+### This in een object
+Als je this in een object gebruikt dan kan je de waarden van het object ophalen bijvoorbeeld:
+```
+var dier = {
+  dier: "hond",
+  dieren: function() {
+    return this.dier;
+  }
+};
+
+console.log(dier.dieren()); // Hond
+```
 ### Strict mode
 In strict mode moet ‘this’ gedefinieerd worden anders blijft het niet gedefinieerd.
 ### Functie
