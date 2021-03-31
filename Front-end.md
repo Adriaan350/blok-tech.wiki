@@ -255,7 +255,7 @@ Dit hierboven zal dus niet werken, omdat een const eerst gedeclareerd moet worde
 ‘this’ in Javascript werkt anders dan in andere talen. Meestal is de waarde van ‘this’ bepaald door hoe een functie wordt aangeroepen, en het kan ook anders zijn elke keer dat een functie wordt aangeroepen. Sinds ES5 kan je bind() gebruiken om de waarde van ‘this’ vast te zetten.
 ### This in een object
 Als je this in een object gebruikt dan kan je de waarden van het object ophalen bijvoorbeeld:
-```
+```js
 var dier = {
   dier: "hond",
   dieren: function() {
@@ -279,6 +279,17 @@ f1() === window; // true
 ## Closures
 Een closure is de combinatie van een functie in functie met referenties naar de buitenste functies.
 Hier wordt een console.log in een functie gedaan en die functie roept een variabele in de buitenste functie aangeroepen. Dit is een voorbeeld van closure.
+```js
+const Naam = "Adriaan";
+
+function printName() {
+  console.log(Naam);
+} 
+```
+Hierboven gebruik ik dus de variabele buiten de functie maar als de variabele in de functie zou staan en ik zou een andere functie aanroepen buiten de functie die er al stond, dan zou de code niet werken.
+
+Hierbeneden is een voorbeeld van Inner/Outer functions. De binnenste functie kan dus de variabele lezen van de buitenste functie.
+
 ```js
 function outerFunc() {
   let outerVar = 'Dit is erbuiten';
