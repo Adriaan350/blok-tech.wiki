@@ -37,6 +37,7 @@ Progressive enhancement zorgt voor een basislijn van essentiele content en funct
 Het is handig, want het zorgt ervoor dat web developers kunnen focussen op de best mogelijke website maken terwijl het ook werkt op bijna alle browsers.
 
 
+![PEbegrip](https://github.com/Adriaan350/blok-tech/blob/main/extra/Enhancement.png)
 ## Artikel
 ### Data Structures: Objects and Arrays
 Een Array wordt gebruikt om een reeks van data op te slaan om vervolgens te kunnen gebruiken. Een Array open en sluit je met de [] haakjes. Elke waarde wordt gescheiden door een komma. Een Array begint met tellen vanaf de 0.
